@@ -5,9 +5,7 @@
 <p align="left">👋 Hey there! I'm on an exhilarating journey to turn my passion for coding into impactful real-world solutions. <br><br>🚀 Every line of code I write is driven by the desire to make a meaningful difference. I thrive on challenges that allow me to create innovative solutions and bring ideas to life.<br><br>💻 I spend my days immersed in technology, exploring, learning, and refining my skills to craft solutions that solve problems and simplify complexities.<br><br>🌟 My goal is to contribute to projects that function seamlessly and leave a positive impact, whether it's enhancing user experiences or streamlining processes.<br><br>🔍 Constantly seeking new opportunities to grow and collaborate, I'm eager to connect with like-minded individuals and teams to create something extraordinary.<br><br>Let's build a better future through code!</p>
 <hr/>
 
-###
-
-<!--<div align="center">
+<div align="center">
  <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=arnabg3112@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=plastic" height="30" alt="gmail logo"  /></a>
  <a href="https://www.linkedin.com/in/babon3112/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=plastic" height="30" alt="linkedin logo"  /></a>
  <a href="https://twitter.com/babon3112" target="_blank"><img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=plastic" height="30" alt="twitter logo"  /></a>
@@ -15,9 +13,7 @@
  <a href="https://www.youtube.com/c/ArnabTechie" target="_blank"><img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=plastic" height="30" alt="youtube logo"  /></a>
  <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=plastic" height="25" alt="hackerrank logo"  />
  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=plastic" height="25" alt="discord logo"  /> 
-</div>-->
-
-###
+</div>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/babon3112/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /></a>
@@ -68,7 +64,7 @@
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=appwrite" height="35" alt="appwrite logo"  />
    <img width="10" />
-  <img src="https://skillicons.dev/icons?i=python" height="50" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=python" height="35" alt="python logo"  />
 </div>
 
 ###
