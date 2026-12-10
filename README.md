@@ -67,13 +67,8 @@
   <img src="https://skillicons.dev/icons?i=postman" height="35" alt="postman logo"  />
   <img width="10" />
   <img src="https://skillicons.dev/icons?i=appwrite" height="35" alt="appwrite logo"  />
-</div>
-<div align="center">
+   <img width="10" />
   <img src="https://skillicons.dev/icons?i=python" height="50" alt="python logo"  />
-  <img width="25" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" alt="c++ logo"  />
-  <img width="25" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="50" alt="c logo"  />
 </div>
 
 ###
